@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/github/v/release/Dushmantha-Amarasinghe/slate?style=flat-square&labelColor=343b41&color=5bb8f5&label=release" alt="release" />
   <img src="https://img.shields.io/github/downloads/Dushmantha-Amarasinghe/slate/total?style=flat-square&labelColor=343b41&color=e8883a&label=downloads" alt="downloads" />
   <img src="https://img.shields.io/badge/platform-Android-3ddc84?style=flat-square&labelColor=343b41&logo=android&logoColor=white" alt="platform" />
+  <img src="https://img.shields.io/badge/license-GPL--3.0-3fb950?style=flat-square&labelColor=343b41" alt="license" />
   <a href="https://dushmantha-amarasinghe.github.io/slate/privacy/"><img src="https://img.shields.io/badge/privacy-policy-5bb8f5?style=flat-square&labelColor=343b41&logo=googlechrome&logoColor=white" alt="privacy policy" /></a>
 </p>
 
@@ -93,6 +94,14 @@ See [RELEASING.md](RELEASING.md) for the one-time signing setup and the steps to
 | Voice notes | record + just_audio |
 | Home screen widget | home_widget (native Android `AppWidgetProvider`) |
 | Distribution | GitHub Releases + a built-in update checker |
+
+---
+
+## License
+
+Copyright (C) 2026 Dushmantha Amarasinghe. Licensed under the **GNU General Public License v3.0**, see [LICENSE](LICENSE).
+
+You are free to use, modify and share Slate. If you share it, with or without changes, you must keep this copyright notice, say what you changed, and release your version under the same license with its source code.
 
 ---
 
